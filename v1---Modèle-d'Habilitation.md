@@ -2,6 +2,8 @@
 
 Parce qu'une photo vaut mieux qu'un long discours. Voici la représentation en mémoire de tous les objets qui sont définis par la suite :
 
+![Représentation en mémoire](https://raw.githubusercontent.com/ditrit/mia/master/.github/wiki/imgs/mem_representation.svg)
+
 1.  **Roles :**
     Ils sont définis simplement par leur nom. Des exemples de rôles possibles sont _Administrator_, _ScrumMaster_, _ProductOwner_, _DEV_, _OPS_, etc.). Gandalf ne fixe pas les rôles utilisables mais propose un ensemble de rôles par défaut (restant à fixer). Les utlisateurs disposant des droits suffisant peuvent renommer / ajouter / supprimer (sauf les rôles par défaut) des rôles.
 
