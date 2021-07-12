@@ -1,4 +1,6 @@
-# Moteur d'habilitation
+# Moteur d'habilitation MIA
+
+La fonction enforce respecte le modèle mathématique suivante:
 
 Pseudo Code (en Go):
 
