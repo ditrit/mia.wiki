@@ -1,6 +1,6 @@
 # MIA v2 Workshop
 
-MIA a une version fonctionnelle. Celle qui est actuellement sur master. Néanmoins après discussion avec Xavier, on s'est rendu compte de certains points qui n'avaient pas été assez clair, et il faudrait donc revenir dessus pour une v2\. Voici les différentes features qu'il faudrait revoir et/ou implémenter
+MIA a une version fonctionnelle. Celle qui est actuellement sur master. Néanmoins, après réflexion, on s'est rendu compte de certains points qui n'avaient pas été assez clair, et il faudrait donc revenir dessus pour une v2\. Voici les différentes features qu'il faudrait revoir et/ou implémenter
 
 ## Le système de DAG
 
