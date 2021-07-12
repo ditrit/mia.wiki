@@ -2,8 +2,6 @@
 
 Parce qu'une photo vaut mieux qu'un long discours. Voici la représentation en mémoire de tous les objets qui sont définis par la suite :
 
-![Représentation en mémoire](https://taiga.orness.com/media/attachments/7/a/4/7/1da5cd913316f06a79398295bb51f721c6650e50037d273482cb55f92233/jesuis_graph_mem.svg)
-
 1.  **Roles :**
     Ils sont définis simplement par leur nom. Des exemples de rôles possibles sont _Administrator_, _ScrumMaster_, _ProductOwner_, _DEV_, _OPS_, etc.). Gandalf ne fixe pas les rôles utilisables mais propose un ensemble de rôles par défaut (restant à fixer). Les utlisateurs disposant des droits suffisant peuvent renommer / ajouter / supprimer (sauf les rôles par défaut) des rôles.
 
