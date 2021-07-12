@@ -1,5 +1,9 @@
 # Modèle d'habilitation MIA
 
+Parce qu'une photo vaut mieux qu'un long discours. Voici la représentation en mémoire de tous les objets qui sont définis par la suite :
+
+![Représentation en mémoire](https://taiga.orness.com/media/attachments/7/a/4/7/1da5cd913316f06a79398295bb51f721c6650e50037d273482cb55f92233/jesuis_graph_mem.svg)
+
 1.  **Roles :**
     Ils sont définis simplement par leur nom. Des exemples de rôles possibles sont _Administrator_, _ScrumMaster_, _ProductOwner_, _DEV_, _OPS_, etc.). Gandalf ne fixe pas les rôles utilisables mais propose un ensemble de rôles par défaut (restant à fixer). Les utlisateurs disposant des droits suffisant peuvent renommer / ajouter / supprimer (sauf les rôles par défaut) des rôles.
 
@@ -29,6 +33,7 @@
 
     *   Règle d'habilitation dans le mode _organisation legacy_ : il s'agit d'une habilitation RBAC classique qui utilisera le domaine racine, par exemple : **P(_admin_unix_, _""_, _commande_reboot_, _execute_) = _allow_**.
     *   Règle d'habilitation dans le mode _organisation agile_ : il s'agit d'une habilitation RBAC avec domaine utilisant typiquement un rôle DevOps, par exemple : **P(_DEV_, _gandalf_, _commande_commit_, _execute_) = _allow_**.
+
 9.  **Requests:**
     Les requêtes correspondent à une interrogation du moteur d'habilitation. Les requêtes sont systématiquement émises afin de valider, au niveau des routeurs des connecteurs, la transmission à l'un de ses workers d'un message ou à l'inverse pour valider la demande d'accès d'un worker à un message.
     Les requêtes sont des quadruplets **R(_u_, _d_, _o_, _a_)** avec :
@@ -37,5 +42,6 @@
     *   _d_ le domaine applicatif identifié dans le message,
     *   _o_ l'objet ou le type d'objet auquel correspond le message
     *   _a_ l'action auquel correspond le message
+
 10.  **Resolution:**
     La résolution est l'action réalisée par le moteur d'habilitation lorsque lui est soumis une requête. La résolution se conclue par un résultat _allow_ ou _deny_. Fonction _Enforce()_
