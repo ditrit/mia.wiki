@@ -1,3 +1,6 @@
+==# No English Version #==
+==# At the time of writing, this project was owned and operated by a French company called Orness. The documentation was therefore written in French. Don't hesitate to translate! #==
+
 # MIA
 
 Ce projet se situe comme un sous-projet du projet Gandalf, mais la plus-value apportée en a fait un projet à part.
