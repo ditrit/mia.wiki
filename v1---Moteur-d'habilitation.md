@@ -2,6 +2,8 @@
 
 La fonction enforce respecte le modèle mathématique suivante:
 
+![Enforce](https://github.com/ditrit/mia/blob/40bb4a3f91058c36d1343d32e11dfeece028e14b/.github/wiki/imgs/enforce.png)
+
 Pseudo Code (en Go):
 
 ```python
