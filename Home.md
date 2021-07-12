@@ -25,7 +25,7 @@ Disposer d'une solution la plus simple possible mais qui permette de gérer les 
 
 *   La recherche d'un framework existant permettent de traiter les différents cas d'usage a permis, dans un premier temps, de retenir [Casbin](https://casbin.org/) dont le modèle PERM permet de répondre à l'ensemble des besoins explicités par Gandalf. Cependant l'expérimentation a rapidement fait apparaître les limitations des implémentations existantes qui ne permettent pas de l'utiliser dans Gandalf. Le principe d'une reprise et adaptation du framework C_asbin_ (possible puisqu'il s'agit d'un framework open-source) est apparue comme trop ambitieuse et complexe par rapport à la création d'un modèle et d'un moteur dédié aux besoins strictes de Gandalf.
 
-## Modèle d'habilitation Gandalf
+## Modèle d'habilitation MIA
 
 1.  **Roles :**
     Ils sont définis simplement par leur nom. Des exemples de rôles possibles sont _Administrator_, _ScrumMaster_, _ProductOwner_, _DEV_, _OPS_, etc.). Gandalf ne fixe pas les rôles utilisables mais propose un ensemble de rôles par défaut (restant à fixer). Les utlisateurs disposant des droits suffisant peuvent renommer / ajouter / supprimer (sauf les rôles par défaut) des rôles.
